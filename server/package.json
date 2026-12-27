@@ -36,7 +36,8 @@
     "test:routes": "node --test test/*.test.js",
     "eval": "node eval/run-eval.js",
     "diagnose:keys": "node src/utils/diagnose-api-keys.js",
-    "eval:regression": "node eval/regression-benchmark.js"
+    "eval:regression": "node eval/regression-benchmark.js",
+    "postinstall": "node src/utils/nvidia-build-smoke.js"
   },
   "dependencies": {
     "@pinecone-database/pinecone": "^3.0.3",
